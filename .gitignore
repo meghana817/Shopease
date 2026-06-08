@@ -1,0 +1,30 @@
+# Build artifacts
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+*.err
+
+# Environment
+.env
+node_modules/
+dist/
+
+# OS
+Thumbs.db
+
+# Compiled files
+*.o
+*.pyc
